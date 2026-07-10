@@ -147,3 +147,7 @@ The README is now a lightweight entry point. Browse the full directory in the ca
 | Travel & Transportation | 45 | [Browse](docs/travel--transportation.md) |
 | Utilities & Helpers | 353 | [Browse](docs/utilities--helpers.md) |
 | Version Control | 76 | [Browse](docs/version-control.md) |
+
+## Support
+
+[![Buy me a coffee](https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=&slug=dayongfan&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff)](https://buymeacoffee.com/dayongfan)
